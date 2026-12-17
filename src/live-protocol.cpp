@@ -9,7 +9,7 @@ namespace lt {
 std::string build_setup_message(const std::string &target, bool echo)
 {
     json j;
-    j["setup"]["model"] = "models/gemini-3.5-live-translate-preview";
+    j["setup"]["model"] = "models/gemini-4-live-translate";
     j["setup"]["generationConfig"]["responseModalities"] = json::array({"AUDIO"});
     j["setup"]["generationConfig"]["translationConfig"]["targetLanguageCode"] = target;
     j["setup"]["generationConfig"]["translationConfig"]["echoTargetLanguage"] = echo;
